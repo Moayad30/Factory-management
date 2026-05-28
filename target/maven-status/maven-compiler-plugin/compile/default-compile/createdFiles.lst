@@ -1,0 +1,15 @@
+com/mycompany/project_3_v2/utils/DataManager.class
+com/mycompany/project_3_v2/models/Task.class
+com/mycompany/project_3_v2/utils/DataRefreshService.class
+com/mycompany/project_3_v2/models/ProductionLine.class
+com/mycompany/project_3_v2/models/TempDataTypes$TempInventoryItem.class
+com/mycompany/project_3_v2/utils/IdGenerator.class
+com/mycompany/project_3_v2/models/TempDataTypes$TempDataManager.class
+com/mycompany/project_3_v2/models/TempDataTypes$TempTask.class
+com/mycompany/project_3_v2/utils/DataRefreshService$1.class
+com/mycompany/project_3_v2/models/User.class
+com/mycompany/project_3_v2/models/InventoryItem.class
+com/mycompany/project_3_v2/utils/FileStorageManager.class
+com/mycompany/project_3_v2/models/TempDataTypes$TempProductionLine.class
+com/mycompany/project_3_v2/models/TempDataTypes.class
+com/mycompany/project_3_v2/Project_3_v2.class

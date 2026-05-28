@@ -1,0 +1,19 @@
+1,Assembly Line A,Active,78.95000000000013
+2,Assembly Line B,Active,100.0
+3,Packaging Line A,Active,79.10000000000005
+4,Packaging Line B,Paused,0.0
+5,Quality Line A,Active,79.10000000000005
+6,Painting Line A,Maintenance,0.0
+7,Testing Line A,Active,65.20000000000012
+8,Calibration Line,Inactive,0.0
+9,Wiring Line A,Active,100.0
+10,Final Assembly,Active,78.20000000000019
+11,Labeling Line,Active,100.0
+12,Inspection Line,Active,100.0
+13,Sorting Line,Inactive,0.0
+14,Wrapping Line,Active,69.20000000000014
+15,Shipping Prep Line,Active,100.0
+16,pipoi,Active,0.0
+17,hkhk,Active,0.0
+18,hkhk,Inactive,0.0
+19,sdfds,Active,0.0

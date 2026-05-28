@@ -1,0 +1,15 @@
+1,Metro Metals,Steel,Ali Rami,555-0101,Amman
+2,North Plastics,Plastic,Sara Khoury,555-0102,Amman
+3,Electro Parts Co,Electronics,Mazen Nassar,555-0103,Zarqa
+4,Fasteners Hub,Hardware,Nour Haddad,555-0104,Irbid
+5,Precision Gears,Mechanical,Fadi Saleh,555-0105,Amman
+6,PackRight,Packaging,Lina Omar,555-0106,Aqaba
+7,Sensor Labs,Electronics,Rami Yusuf,555-0107,Zarqa
+8,ClearChem,Consumables,Salma Hani,555-0108,Madaba
+9,WireWorks,Cables,Ahmad Zaid,555-0109,Irbid
+10,MotorTech,Electronics,Huda Karim,555-0110,Amman
+11,PaintPro,Consumables,Tareq Sami,555-0111,Salt
+12,BoxCraft,Packaging,Rasha Fares,555-0112,Amman
+13,Conveyor Supply,Mechanical,Majd Ali,555-0113,Zarqa
+14,SealPoint,Hardware,Noor Aziz,555-0114,Jerash
+15,Quality Tools,Tools,Yara Saad,555-0115,Irbid

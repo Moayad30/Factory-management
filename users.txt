@@ -1,0 +1,4 @@
+1,admin,admin123,Manager,Admin User
+2,soso,s1234,Manager,soso Doe
+3,sup,sup123,Supervisor,sup Smith
+4,lolo,l1234,Supervisor,lolo Wilson

@@ -1,0 +1,15 @@
+1,Bolt M6,Hardware,0.12,4448,300
+2,Nut M6,Hardware,0.08,6000,400
+3,Steel Plate 2mm,Materials,12.5,800,100
+4,Aluminum Sheet 1mm,Materials,9.75,1200,150
+5,Motor 250W,Electronics,45.0,200,20
+6,Sensor IR,Electronics,3.2,1500,200
+7,Control Board V2,Electronics,18.9,350,50
+8,Plastic Housing Small,Materials,1.85,2200,300
+9,Cable Harness 1m,Electronics,2.1,1800,250
+10,Conveyor Belt 5m,Mechanical,125.0,40,5
+11,Gear Set A,Mechanical,22.5,300,30
+12,Bearing 608,Mechanical,1.15,2000,300
+13,Adhesive Tube,Consumables,4.6,500,80
+14,Paint Blue 1L,Consumables,7.9,260,40
+15,Packaging Box Medium,Packaging,0.65,5000,600
